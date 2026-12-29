@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="th"><head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#070b11" name="theme-color"/>
+  <meta content="dark" name="color-scheme"/>
+
+  <title data-i18n="meta.title">PowerPlayX — PowerPOS, PowerTV, ซอฟต์แวร์สั่งทำ และอีเวนต์</title>
+  <meta content="PowerPlayX สร้าง PowerPOS, PowerTV, PowerFTP, PowerEyes, PowerRemote, PowerBoot และซอฟต์แวร์ธุรกิจสั่งทำ พร้อมระบบตั๋ว ถ่ายภาพอีเวนต์ และบริหารงานประชุม/เอ็กซ์โป" data-i18n-attr="content:meta.description" name="description"/>
+  <link href="https://powerplayx.com/" rel="canonical"/><link href="https://powerplayx.com/" hreflang="th" rel="alternate"/><link href="https://powerplayx.com/?lang=en" hreflang="en" rel="alternate"/><link href="https://powerplayx.com/" hreflang="x-default" rel="alternate"/>
+
+  <meta content="website" property="og:type"/><meta content="th_TH" data-i18n-attr="content:meta.locale" property="og:locale"/><meta content="en_US" property="og:locale:alternate"/>
+  <meta content="PowerPlayX" property="og:site_name"/>
+  <meta content="PowerPlayX — PowerPOS, PowerTV, ซอฟต์แวร์สั่งทำ และอีเวนต์" data-i18n-attr="content:meta.ogTitle" property="og:title"/>
+  <meta content="PowerPOS, PowerTV, PowerFTP, PowerEyes, PowerRemote, PowerBoot และระบบสั่งทำ — พร้อมระบบตั๋ว ถ่ายภาพอีเวนต์ และบริหารงานประชุม/เอ็กซ์โป" data-i18n-attr="content:meta.ogDescription" property="og:description"/>
+  <meta content="https://powerplayx.com/" property="og:url"/>
+  <meta content="https://powerplayx.com/assets/img/og-powerplayx.jpg" property="og:image"/>
+  <meta content="1200" property="og:image:width"/>
+  <meta content="630" property="og:image:height"/>
+  <meta content="PowerPlayX — PowerPOS, PowerTV, ซอฟต์แวร์ธุรกิจ และงานอีเวนต์" data-i18n-attr="content:meta.ogAlt" property="og:image:alt"/>
+  <meta content="summary_large_image" name="twitter:card"/>
+  <meta content="PowerPlayX — PowerPOS, PowerTV, ซอฟต์แวร์สั่งทำ และอีเวนต์" data-i18n-attr="content:meta.twTitle" name="twitter:title"/>
+  <meta content="PowerPOS, PowerTV, PowerFTP, PowerEyes, PowerRemote, PowerBoot และระบบสั่งทำ — พร้อมระบบตั๋ว ถ่ายภาพอีเวนต์ และบริหารงานประชุม/เอ็กซ์โป" data-i18n-attr="content:meta.twDescription" name="twitter:description"/>
+  <meta content="https://powerplayx.com/assets/img/og-powerplayx.jpg" name="twitter:image"/>
+
+  <link href="assets/img/favicon.svg" rel="icon" type="image/svg+xml"/>
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon"/>
+  <link as="font" crossorigin="" href="assets/fonts/inter-latin.woff2" rel="preload" type="font/woff2"/><link as="font" crossorigin="" href="assets/fonts/noto-sans-thai-thai.woff2" rel="preload" type="font/woff2"/>
+  <link href="assets/css/site.css" rel="stylesheet"/>
+
+  <script>document.documentElement.classList.add("js");</script>
+
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://powerplayx.com/#organization",
+      "name": "PowerPlayX",
+      "url": "https://powerplayx.com/",
+      "logo": "https://powerplayx.com/assets/img/apple-touch-icon.png",
+      "email": "powerplayx@gmail.com",
+      "telephone": "+66851618676",
+      "founder": {
+        "@type": "Person",
+        "name": "Mr.PowerPlayX"
+      },
+      "description": "PowerPlayX สร้าง PowerPOS, PowerTV, PowerFTP, PowerEyes, PowerRemote, PowerBoot และซอฟต์แวร์ธุรกิจสั่งทำ พร้อมระบบตั๋ว ให้บริการถ่ายภาพอีเวนต์และบริหารงานประชุม/เอ็กซ์โป",
+      "knowsAbout": [
+        "Point of sale",
+        "Live TV",
+        "FTP client",
+        "LAN device discovery",
+        "Android TV remote",
+        "Bootable USB creator",
+        "Business websites",
+        "MotorExpo",
+        "Auction management",
+        "Store management",
+        "Event photography",
+        "Conference and expo management",
+        "Ticketing"
+      ],
+      "availableLanguage": [
+        "th",
+        "en"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://powerplayx.com/#website",
+      "url": "https://powerplayx.com/",
+      "name": "PowerPlayX",
+      "publisher": {
+        "@id": "https://powerplayx.com/#organization"
+      },
+      "inLanguage": "th"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "PowerPOS",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Android, Windows",
+      "url": "https://powerplayx.com/releases.html#powerpos",
+      "publisher": {
+        "@id": "https://powerplayx.com/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "PowerTV",
+      "applicationCategory": "EntertainmentApplication",
+      "operatingSystem": "Android, Android TV",
+      "url": "https://powerplayx.com/releases.html#powertv",
+      "publisher": {
+        "@id": "https://powerplayx.com/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "PowerFTP",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Android, Windows",
+      "url": "https://powerplayx.com/releases.html#powerftp",
+      "publisher": {
+        "@id": "https://powerplayx.com/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "PowerEyes",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Android",
+      "url": "https://powerplayx.com/releases.html#powereyes",
+      "publisher": {
+        "@id": "https://powerplayx.com/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "PowerRemote",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Android",
+      "url": "https://powerplayx.com/releases.html#powerremote",
+      "publisher": {
+        "@id": "https://powerplayx.com/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "PowerBoot",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Android",
+      "url": "https://powerplayx.com/releases.html#powerboot",
+      "publisher": {
+        "@id": "https://powerplayx.com/#organization"
+      }
+    }
+  ]
+}</script>
+</head>
+
+<body id="top">
+  <a class="skip-link" data-i18n="a11y.skip" href="#main">ข้ามไปยังเนื้อหา</a>
+  <div aria-hidden="true" class="page-bg"></div>
+
+  <svg aria-hidden="true" class="svg-sprite" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7"></path></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m9 8-4 4 4 4M15 8l4 4-4 4"></path></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"></path></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 16v-3.2l1.9-4.4A2 2 0 0 1 8.7 7h6.6a2 2 0 0 1 1.8 1.1L19 12.8V16"></path><path d="M4 16h16v3H4z"></path><path d="M7.5 12.5h.01M16.5 12.5h.01"></path></symbol>
+    <symbol id="i-gavel" viewBox="0 0 24 24"><path d="m14 13-7.5 7.5a2.12 2.12 0 0 1-3-3L11 10"></path><path d="m16 16 6-6"></path><path d="m8 8 6-6"></path><path d="m9 7 8 8"></path><path d="m21 11-8-8"></path></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M3.5 9 5 4h14l1.5 5"></path><path d="M3 9h18v11H3z"></path><path d="M9 20v-6h6v6"></path></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="m3.5 7 8.5 5.8L20.5 7"></path></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 3h3.4l1.7 4.3-2.3 1.4a12.5 12.5 0 0 0 6.5 6.5l1.4-2.3L21 14.6V18a2 2 0 0 1-2.2 2A17.8 17.8 0 0 1 4 5.2 2 2 0 0 1 6 3Z"></path></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"></circle><path d="M4.5 21a7.5 7.5 0 0 1 15 0"></path></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect height="12" rx="2" width="12" x="9" y="9"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 5 3.5 8 7 9 3.5-1 7-4 7-9V6l-7-3Z"></path></symbol>
+    <symbol id="i-devices" viewBox="0 0 24 24"><rect height="10" rx="2" width="14" x="2" y="4"></rect><path d="M6 20h8M10 14v6"></path><rect height="11" rx="1.5" width="5" x="17" y="9"></rect></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13.2 2 5 14h6l-1 8 9-13h-6l.2-7Z"></path></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5 21 3Z"></path></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l1.6-2.2A1 1 0 0 1 9.4 5h5.2a1 1 0 0 1 .8.4L17 8h3a1 1 0 0 1 1 1v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a1 1 0 0 1 1-1Z"></path><circle cx="12" cy="13.5" r="3.5"></circle></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect height="16" rx="2" width="18" x="3" y="5"></rect><path d="M3 10h18M8 3v4M16 3v4"></path><path d="M8 14h2M14 14h2M8 17h2M14 17h2"></path></symbol>
+    <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M4 8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4V8Z"></path><path d="M14 6v2M14 11v2M14 16v2"></path></symbol>
+    <symbol id="i-ftp" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"></path><path d="M9 16v-5M9 11l-2 2M9 11l2 2"></path></symbol>
+    <symbol id="i-window" viewBox="0 0 24 24"><rect height="7" rx="1" width="7" x="4" y="4"></rect><rect height="7" rx="1" width="7" x="13" y="4"></rect><rect height="7" rx="1" width="7" x="4" y="13"></rect><rect height="7" rx="1" width="7" x="13" y="13"></rect></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m5 8 4 4-4 4M12 17h7"></path></symbol>
+    <symbol id="i-tv" viewBox="0 0 24 24"><rect height="12" rx="2" width="18" x="3" y="5"></rect><path d="M8 21h8M12 17v4"></path></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"></path><circle cx="12" cy="12" r="3"></circle></symbol>
+    <symbol id="i-remote" viewBox="0 0 24 24"><rect height="19" rx="3" width="10" x="7" y="2.5"></rect><circle cx="12" cy="7.5" r="1.2"></circle><path d="M10 12h4M12 14v4"></path></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a aria-label="PowerPlayX — กลับขึ้นด้านบน" class="brand" data-i18n-attr="aria-label:header.brandAria" href="#top">
+        <img alt="" class="brand-mark" height="40" src="assets/img/logo.svg" width="40"/>
+        <span class="brand-word">PowerPlay<span class="brand-x">X</span></span>
+      </a>
+
+      <nav aria-label="เมนูหลัก" class="desktop-nav" data-i18n-attr="aria-label:nav.primaryAria">
+        <a data-i18n="nav.products" href="#products">สินค้า</a>
+        <a data-i18n="nav.services" href="#services">สิ่งที่เราสร้าง</a>
+        <a data-i18n="nav.releases" href="releases.html">ดาวน์โหลด</a>
+        <a data-i18n="nav.events" href="#events">อีเวนต์</a>
+        <a data-i18n="nav.approach" href="#approach">วิธีการทำงาน</a>
+        <a data-i18n="nav.contact" href="#contact">ติดต่อ</a>
+      </nav>
+
+      <div class="header-actions"><div aria-label="ภาษา" class="lang-switch" data-i18n-attr="aria-label:lang.label" role="group"><button aria-label="Thai" aria-pressed="true" class="is-active" data-lang-btn="th" type="button">TH</button><button aria-label="English" aria-pressed="false" data-lang-btn="en" type="button">EN</button></div>
+        <a class="btn btn-primary btn-sm" href="#contact"><span data-i18n="nav.cta">เริ่มโปรเจกต์</span><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a>
+        <button aria-controls="mobile-nav" aria-expanded="false" aria-label="เปิดเมนู" class="menu-btn" type="button">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobile-nav">
+    <nav aria-label="เมนูมือถือ" data-i18n-attr="aria-label:nav.mobileAria">
+      <a data-i18n="nav.products" href="#products">สินค้า</a>
+      <a data-i18n="nav.services" href="#services">สิ่งที่เราสร้าง</a>
+      <a data-i18n="nav.releases" href="releases.html">ดาวน์โหลด</a>
+      <a data-i18n="nav.events" href="#events">อีเวนต์</a>
+      <a data-i18n="nav.approach" href="#approach">วิธีการทำงาน</a>
+      <a data-i18n="nav.contact" href="#contact">ติดต่อ</a>
+    </nav>
+    <div class="mobile-nav-foot"><div class="mobile-lang"><span data-i18n="lang.label">ภาษา</span><div aria-label="ภาษา" class="lang-switch lang-switch--mobile" data-i18n-attr="aria-label:lang.label" role="group"><button aria-label="Thai" aria-pressed="true" class="is-active" data-lang-btn="th" type="button">TH</button><button aria-label="English" aria-pressed="false" data-lang-btn="en" type="button">EN</button></div></div>
+      <a href="mailto:powerplayx@gmail.com">powerplayx@gmail.com</a>
+      <a href="tel:+66851618676">085-161-8676</a>
+      <a class="btn btn-primary" href="#contact"><span data-i18n="nav.cta">เริ่มโปรเจกต์</span><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+    <!-- Hero -->
+    <section aria-labelledby="hero-title" class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="hero.eyebrow">PowerPlayX · สตูดิโอซอฟต์แวร์</span></p>
+          <h1 data-i18n-html="hero.title" id="hero-title">ซอฟต์แวร์ที่สร้างมาเพื่อ <em>ธุรกิจของคุณ</em></h1>
+          <p class="lede" data-i18n="hero.lede">เราพัฒนา PowerPOS, PowerTV และระบบที่ออกแบบเฉพาะสำหรับธุรกิจค้าปลีก ยานยนต์ และการประมูล — ใช้งานได้บน Android, Windows และหน้าจอใหญ่</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#products"><span data-i18n="hero.explore">สำรวจสินค้าของเรา</span><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a>
+            <a class="btn btn-ghost" data-i18n="hero.talk" href="#contact">คุยกับ Mr.PowerPlayX</a>
+          </div>
+          <dl class="hero-facts">
+            <div class="hero-fact">
+              <dt data-i18n="hero.fact1Title">เซิร์ฟเวอร์ของคุณ</dt>
+              <dd data-i18n="hero.fact1Text">ข้อมูลของคุณ คุณควบคุมเอง</dd>
+            </div>
+            <div class="hero-fact">
+              <dt data-i18n="hero.fact2Title">Android · Windows · TV</dt>
+              <dd data-i18n="hero.fact2Text">ทีมเดียว ทุกหน้าจอ</dd>
+            </div>
+            <div class="hero-fact">
+              <dt>TH / EN</dt>
+              <dd data-i18n="hero.fact3Text">รองรับภาษาไทยและอังกฤษ</dd>
+            </div>
+          </dl>
+          <p class="hero-also"><svg aria-hidden="true" class="icon"><use href="#i-camera"></use></svg><span data-i18n="hero.alsoPrefix">นอกจากนี้:</span> <a data-i18n="hero.alsoLink" href="#events">ถ่ายภาพอีเวนต์ บริหารงานเอ็กซ์โป และระบบตั๋ว</a></p>
+        </div>
+
+        <div class="hero-stage">
+          <div aria-hidden="true" class="stage-orb stage-orb-a"></div>
+          <div aria-hidden="true" class="stage-orb stage-orb-b"></div>
+          <div aria-hidden="true" class="stage-plate"></div>
+
+          <div class="tv-shot">
+            <div class="tv-bar">
+              <span class="tv-brand"><span class="live-dot"></span>PowerTV</span>
+              <span class="tv-note" data-i18n="hero.tvNote">ไกด์สด · ทีวีและวิทยุ</span>
+              <span class="tv-tag">Android TV</span>
+            </div>
+            <img alt="ไกด์ช่อง PowerTV แสดงช่องทีวีสดบน Android TV" data-i18n-attr="alt:hero.tvAlt" fetchpriority="high" height="720" src="assets/img/powertv-guide.webp" width="1280"/>
+          </div>
+
+          <div aria-hidden="true" class="pos-float">
+            <div class="pos-float-top"><span class="pos-float-mark"><svg class="icon"><use href="#i-bolt"></use></svg></span>PowerPOS<span class="pos-chip" data-i18n="hero.posRegister">เครื่องแคชเชียร์</span></div>
+            <p class="pos-label" data-i18n="hero.posToday">ยอดขายวันนี้</p>
+            <p class="pos-total">฿48,250<span>.00</span></p>
+            <div class="pos-chart">
+              <span style="--h:34%"></span><span style="--h:52%"></span><span style="--h:44%"></span><span style="--h:66%"></span><span style="--h:58%"></span><span style="--h:76%"></span><span style="--h:64%"></span><span style="--h:88%"></span><span style="--h:72%"></span><span style="--h:96%"></span>
+            </div>
+            <div class="pos-meta"><span data-i18n="hero.posOrders">128 ออเดอร์</span><span class="pos-trend">↑ 18.4%</span></div>
+          </div>
+
+          <div class="build-tag">
+            <span class="build-tag-icon"><svg aria-hidden="true" class="icon"><use href="#i-code"></use></svg></span>
+            <span class="build-tag-copy"><strong data-i18n="hero.buildTitle">ระบบสั่งทำ</strong><small data-i18n="hero.buildSub">MotorExpo · ประมูล · ร้านค้า</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capability ribbon -->
+    <div aria-hidden="true" class="ribbon">
+      <div class="ribbon-track">
+        <div class="ribbon-set">
+          <span data-i18n="ribbon.pos">ระบบขายหน้าร้าน</span><i></i><span data-i18n="ribbon.live">ทีวีสด</span><i></i><span data-i18n="ribbon.web">เว็บไซต์ลูกค้า</span><i></i><span data-i18n="ribbon.motor">MotorExpo</span><i></i><span data-i18n="ribbon.auction">ระบบจัดการประมูล</span><i></i><span data-i18n="ribbon.store">ระบบจัดการร้านค้า</span><i></i><span data-i18n="ribbon.apps">แอป Android</span><i></i><span data-i18n="ribbon.systems">ระบบเว็บ</span><i></i>
+        </div>
+        <div class="ribbon-set">
+          <span data-i18n="ribbon.pos">ระบบขายหน้าร้าน</span><i></i><span data-i18n="ribbon.live">ทีวีสด</span><i></i><span data-i18n="ribbon.web">เว็บไซต์ลูกค้า</span><i></i><span data-i18n="ribbon.motor">MotorExpo</span><i></i><span data-i18n="ribbon.auction">ระบบจัดการประมูล</span><i></i><span data-i18n="ribbon.store">ระบบจัดการร้านค้า</span><i></i><span data-i18n="ribbon.apps">แอป Android</span><i></i><span data-i18n="ribbon.systems">ระบบเว็บ</span><i></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Products -->
+    <section aria-labelledby="products-title" class="section products" id="products">
+      <div class="wrap">
+        <div class="section-head">
+          <div data-reveal="">
+            <p class="kicker"><span class="kicker-num">01</span><span data-i18n="products.kicker">สินค้า</span></p>
+            <h2 data-i18n="products.title" id="products-title">ผลิตภัณฑ์ที่สร้างมาเพื่อใช้งานจริง</h2>
+          </div>
+          <p class="section-lede" data-i18n="products.lede" data-reveal="">PowerPOS ดูแลเคาน์เตอร์ขาย PowerTV ดูแลหน้าจอ ทั้งสองเป็นผลิตภัณฑ์ของเรา — ออกแบบ สร้าง และดูแลเองทั้งหมด</p>
+        </div>
+
+        <div class="product-grid">
+          <!-- PowerPOS -->
+          <article class="product-card product-card--pos" data-reveal="">
+            <div class="product-visual">
+              <div aria-hidden="true" class="pos-mock">
+                <div class="pos-mock-bar">
+                  <span class="win-dots"><i></i><i></i><i></i></span>
+                  <span class="pos-mock-title">PowerPOS · PowerPlay Store</span>
+                  <span class="pos-mock-open">Open</span>
+                </div>
+                <div class="pos-mock-body">
+                  <div class="pos-menu">
+                    <div class="pos-tabs"><span class="is-on">All</span><span>Drinks</span><span>Bakery</span></div>
+                    <div class="pos-grid">
+                      <div class="pos-item"><span class="sw sw-1"></span><strong>Espresso</strong><small>฿45</small></div>
+                      <div class="pos-item"><span class="sw sw-2"></span><strong>Latte</strong><small>฿60</small></div>
+                      <div class="pos-item"><span class="sw sw-3"></span><strong>Croissant</strong><small>฿55</small></div>
+                      <div class="pos-item"><span class="sw sw-4"></span><strong>Iced tea</strong><small>฿50</small></div>
+                      <div class="pos-item"><span class="sw sw-5"></span><strong>Cookie</strong><small>฿35</small></div>
+                      <div class="pos-item"><span class="sw sw-6"></span><strong>Water</strong><small>฿15</small></div>
+                    </div>
+                  </div>
+                  <div class="pos-cart">
+                    <div class="pos-cart-head">Order #1042 <span>Dine in</span></div>
+                    <div class="pos-line"><span>Latte × 2</span><b>฿120</b></div>
+                    <div class="pos-line"><span>Croissant</span><b>฿55</b></div>
+                    <div class="pos-line pos-line--muted"><span>VAT 7%</span><b>฿12.25</b></div>
+                    <div class="pos-cart-total"><span>Total</span><b>฿187.25</b></div>
+                    <div class="pos-charge">Charge ฿187.25</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="product-body">
+              <div class="product-head">
+                <span class="product-logo product-logo--pos"><svg aria-hidden="true" class="icon"><use href="#i-bolt"></use></svg></span>
+                <span class="product-name">PowerPOS</span>
+                <span class="product-badge product-badge--pos" data-i18n="pos.badge">ระบบขายหน้าร้าน</span>
+              </div>
+              <h3 data-i18n="pos.h3">ควบคุมทุกอย่างที่เคาน์เตอร์</h3>
+              <p data-i18n="pos.p">ขายสินค้า สแกนบาร์โค้ด และพิมพ์ใบเสร็จได้จากเบราว์เซอร์ Android หรือ Windows — ทุกสาขาใช้ข้อมูลชุดเดียวกัน</p>
+              <ul class="feature-list">
+                <li data-i18n="pos.f1">Android · Windows</li>
+                <li data-i18n="pos.f2">สแกนบาร์โค้ดด้วยกล้อง</li>
+                <li data-i18n="pos.f3">พิมพ์ใบเสร็จและใบครัว</li>
+              </ul>
+              <div class="product-actions">
+                <a class="btn btn-primary btn-sm" href="releases.html#powerpos"><span data-i18n="pos.download">ดาวน์โหลด PowerPOS</span><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a>
+                <a class="text-link" href="https://powerplayx.com/PowerPOS/"><span data-i18n="pos.try">ลองใช้ PowerPOS — สมัครด้วยอีเมล</span><svg aria-hidden="true" class="icon"><use href="#i-arrow-up"></use></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PowerTV -->
+          <article class="product-card product-card--tv" data-reveal="">
+            <div class="product-visual">
+              <div class="tv-phone">
+                <img alt="ไกด์ช่อง PowerTV แสดงช่องทีวีสดบน Android TV" data-i18n-attr="alt:hero.tvAlt" height="720" loading="lazy" src="assets/img/powertv-guide.webp" width="1280"/>
+              </div>
+              <span class="tv-phone-tag"><span class="live-dot"></span><span data-i18n="tv.tag">ทีวี · แท็บเล็ต · มือถือ</span></span>
+            </div>
+            <div class="product-body">
+              <div class="product-head">
+                <img alt="" class="product-logo product-logo--tv" height="44" src="assets/img/powertv-icon.png" width="44"/>
+                <span class="product-name">PowerTV</span>
+                <span class="product-badge product-badge--tv" data-i18n="tv.badge">ทีวีฟรี</span>
+              </div>
+              <h3 data-i18n="tv.h3">ทีวีสด ทุกหน้าจอ</h3>
+              <p data-i18n="tv.p">ไกด์ช่องฟรีพร้อมทีวีและวิทยุสด สำหรับ Android TV แท็บเล็ต และมือถือ — APK เดียว รองรับรีโมตและเต็มจอ</p>
+              <ul class="feature-list">
+                <li data-i18n="tv.f1">ทีวี · แท็บเล็ต · มือถือ</li>
+                <li data-i18n="tv.f2">ทีวีและวิทยุสด</li>
+                <li data-i18n="tv.f3">พร้อมรีโมตและทัช</li>
+              </ul>
+              <div class="product-actions">
+                <a class="btn btn-tv btn-sm" href="releases.html#powertv"><span data-i18n="tv.download">ดาวน์โหลด PowerTV</span><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a>
+                <a class="btn btn-ghost btn-sm" href="https://powerplayx.com/play/" target="_blank" rel="noopener"><span data-i18n="downloads.liveWeb">ดูเว็บเวอร์ชันสด</span><svg aria-hidden="true" class="icon"><use href="#i-arrow-up"></use></svg></a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="product-more" data-reveal="">
+          <a class="text-link" href="releases.html"><span data-i18n="products.allReleases">รีลีสและดาวน์โหลดทั้งหมด</span><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- What we build -->
+    <section aria-labelledby="services-title" class="section services" id="services">
+      <div class="wrap services-layout">
+        <div class="services-intro">
+          <div data-reveal="">
+            <p class="kicker"><span class="kicker-num">02</span><span data-i18n="services.kicker">สิ่งที่เราสร้าง</span></p>
+            <h2 data-i18n="services.title" id="services-title">ทุกส่วนของธุรกิจ ทำให้เป็นซอฟต์แวร์ได้</h2>
+            <p data-i18n="services.p1">นอกจากผลิตภัณฑ์ของเรา เรายังสร้างระบบที่ออกแบบตามวิธีทำงานจริงของทีมคุณ — ทั้งออนไลน์ ในร้าน และบนโชว์รูม</p>
+            <p data-i18n="services.p2">ไม่ใช่สคริปต์สำเร็จรูปที่ต้องฝืนใช้งาน เราเริ่มจากกระบวนการของคุณและสร้างระบบที่เล็กที่สุดที่ทำงานได้ดี</p>
+            <a class="text-link text-link--lg" href="#contact"><span data-i18n="services.cta">บอกเราว่าคุณต้องการอะไร</span><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a>
+            <p class="aside-note" data-i18n="services.aside">บ่อยครั้ง โปรเจกต์เริ่มจากกระบวนการที่ยังอยู่ใน Excel, WhatsApp และกระดาษ</p>
+          </div>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card" data-reveal="">
+            <span class="service-icon"><svg aria-hidden="true" class="icon"><use href="#i-globe"></use></svg></span>
+            <p class="service-tag" data-i18n="service.webTag">เว็บไซต์</p>
+            <h3 data-i18n="service.webTitle">เว็บไซต์ลูกค้า</h3>
+            <p data-i18n="service.webDesc">เว็บไซต์การตลาดและร้านค้าออนไลน์บนโดเมนของคุณ พร้อมแคตตาล็อก ฟอร์มสอบถาม และระบบชำระเงินที่ธุรกิจต้องการ</p>
+            <a class="service-link" data-service="Customer website" href="#contact"><span data-i18n="services.discuss">พูดคุยเรื่องนี้</span><svg aria-hidden="true" class="icon"><use href="#i-arrow-up"></use></svg></a>
+          </article>
+
+          <article class="service-card" data-reveal="">
+            <span class="service-icon service-icon--mint"><svg aria-hidden="true" class="icon"><use href="#i-car"></use></svg></span>
+            <p class="service-tag" data-i18n="service.motorTag">แพลตฟอร์ม</p>
+            <h3>MotorExpo</h3>
+            <p data-i18n="service.motorDesc">แพลตฟอร์มเอ็กซ์โปและโชว์รูมยานยนต์ของเรา — รถ ผู้แสดงสินค้า คำสอบถาม และหน้าเอ็กซ์โปในที่เดียว</p>
+            <a class="service-link" data-service="MotorExpo" href="#contact"><span data-i18n="services.discuss">พูดคุยเรื่องนี้</span><svg aria-hidden="true" class="icon"><use href="#i-arrow-up"></use></svg></a>
+          </article>
+
+          <article class="service-card" data-reveal="">
+            <span class="service-icon"><svg aria-hidden="true" class="icon"><use href="#i-gavel"></use></svg></span>
+            <p class="service-tag" data-i18n="service.auctionTag">การดำเนินงาน</p>
+            <h3 data-i18n="service.auctionTitle">ระบบจัดการประมูล</h3>
+            <p data-i18n="service.auctionDesc">แคตตาล็อก ล็อต ลงทะเบียนผู้เสนอราคา และผลการประมูล — ระบบเดียวแทนโฟลเดอร์สเปรดชีต</p>
+            <a class="service-link" data-service="Auction management" href="#contact"><span data-i18n="services.discuss">พูดคุยเรื่องนี้</span><svg aria-hidden="true" class="icon"><use href="#i-arrow-up"></use></svg></a>
+          </article>
+
+          <article class="service-card" data-reveal="">
+            <span class="service-icon service-icon--mint"><svg aria-hidden="true" class="icon"><use href="#i-store"></use></svg></span>
+            <p class="service-tag" data-i18n="service.storeTag">การดำเนินงาน</p>
+            <h3 data-i18n="service.storeTitle">ระบบจัดการร้านค้า</h3>
+            <p data-i18n="service.storeDesc">สต็อก การจัดซื้อ พนักงาน และรายงานสาขา เชื่อมกับ PowerPOS ในจุดที่คุณต้องการ</p>
+            <a class="service-link" data-service="Store management" href="#contact"><span data-i18n="services.discuss">พูดคุยเรื่องนี้</span><svg aria-hidden="true" class="icon"><use href="#i-arrow-up"></use></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Events & photography -->
+    <section aria-labelledby="events-title" class="section events" id="events">
+      <div class="wrap">
+        <div class="section-head">
+          <div data-reveal="">
+            <p class="kicker"><span class="kicker-num">03</span><span data-i18n="events.kicker">งานหน้างาน</span></p>
+            <h2 data-i18n="events.title" id="events-title">นอกจากหน้าจอ</h2>
+          </div>
+          <p class="section-lede" data-i18n="events.lede" data-reveal="">ทีมเดียวกันดูแลได้ทั้งงาน — ถ่ายภาพงานประชุมและเอ็กซ์โป บริหารอีเวนต์ตั้งแต่ผังบูธจนถึงวันปิดงาน และระบบตั๋วที่อยู่เบื้องหลัง</p>
+        </div>
+
+        <div class="event-band" data-reveal="">
+          <article class="event-half">
+            <div class="event-top">
+              <span class="event-icon"><svg aria-hidden="true" class="icon"><use href="#i-camera"></use></svg></span>
+              <span class="event-tag" data-i18n="events.photoTag">การถ่ายภาพ</span>
+            </div>
+            <h3 data-i18n="events.photoTitle">ถ่ายภาพอีเวนต์และเอ็กซ์โป</h3>
+            <p data-i18n="events.photoDesc">งานประชุม เอ็กซ์โป และเปิดตัวสินค้า ภาพคมชัด พร้อมใช้สำหรับเว็บไซต์และโซเชียลของคุณ</p>
+            <ul class="event-list">
+              <li data-i18n="events.photoL1">ถ่ายภาพงานประชุมและเอ็กซ์โป</li>
+              <li data-i18n="events.photoL2">สินค้า บูธ และผู้คน</li>
+              <li data-i18n="events.photoL3">ปรับแต่งและส่งไฟล์พร้อมลงเว็บ</li>
+            </ul>
+            <a class="text-link event-link" data-service="Event photography" href="#contact"><span data-i18n="events.photoLink">จองคิวถ่ายภาพอีเวนต์</span><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a>
+          </article>
+
+          <article class="event-half event-half--mint">
+            <div class="event-top">
+              <span class="event-icon event-icon--mint"><svg aria-hidden="true" class="icon"><use href="#i-calendar"></use></svg></span>
+              <span class="event-tag" data-i18n="events.manageTag">การบริหารงาน</span>
+            </div>
+            <h3 data-i18n="events.manageTitle">บริหารงานประชุมและเอ็กซ์โป</h3>
+            <p data-i18n="events.manageDesc">วางแผน ประสานผู้แสดงสินค้า และดูแลหน้างาน เพื่อให้พื้นที่งานดำเนินไปตามเวลาและผู้แสดงสินค้าทุกคนรู้ว่าต้องอยู่ตรงไหน</p>
+            <ul class="event-list">
+              <li data-i18n="events.manageL1">ประสานผู้แสดงสินค้า</li>
+              <li data-i18n="events.manageL2">ผังพื้นที่และงานหน้างาน</li>
+              <li data-i18n="events.manageL3">บริหารหน้างาน</li>
+            </ul>
+            <a class="text-link event-link" data-service="Conference &amp; expo management" href="#contact"><span data-i18n="events.manageLink">วางแผนอีเวนต์</span><svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a>
+          </article>
+        </div>
+
+        <div class="ticket-band" id="ticketing" data-reveal="">
+          <span class="ticket-icon"><svg class="icon" aria-hidden="true"><use href="#i-ticket"></use></svg></span>
+          <div class="ticket-copy">
+            <span class="ticket-tag" data-i18n="ticket.tag">ระบบตั๋ว</span>
+            <h3 data-i18n="ticket.title">ระบบตั๋วและเช็กอิน</h3>
+            <p data-i18n="ticket.desc">ขายตั๋วออนไลน์ ออกตั๋ว QR และเช็กอินหน้างาน พร้อมรายงานยอดขายและผู้เข้าร่วม</p>
+            <ul class="ticket-list">
+              <li data-i18n="ticket.l1">ขายตั๋วออนไลน์</li>
+              <li data-i18n="ticket.l2">ตั๋ว QR</li>
+              <li data-i18n="ticket.l3">เช็กอินหน้างาน</li>
+            </ul>
+          </div>
+          <a class="text-link ticket-link" href="#contact" data-service="Ticket system"><span data-i18n="ticket.link">คุยเรื่องระบบตั๋ว</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        </div>
+
+        <div class="work-head" data-reveal="">
+          <div>
+            <h3 data-i18n="work.title">ผลงานที่ผ่านมา</h3>
+            <p data-i18n="work.lede">ภาพ งานหน้างาน และระบบเบื้องหลังโดย Mr.PowerPlayX</p>
+          </div>
+          <span class="work-hint" data-i18n="work.hint">ปัดเพื่อดูเพิ่ม →</span>
+        </div>
+
+        <div class="work-grid" data-reveal="" tabindex="0" role="group" aria-label="ผลงานที่ผ่านมา" data-i18n-attr="aria-label:work.title">
+          <figure class="work-card">
+            <div class="work-media">
+              <img src="assets/img/work-motorexpo-2023.webp" width="1100" height="825" loading="lazy" decoding="async" alt="เคาน์เตอร์ลงทะเบียนงาน Motor Expo 2023" data-i18n-attr="alt:work.1.alt">
+            </div>
+            <figcaption class="work-caption">
+              <span class="work-tag">Motor Expo 2023</span>
+              <strong data-i18n="work.1.title">ลงทะเบียนและประสานผู้แสดงสินค้า</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="work-card">
+            <div class="work-media">
+              <img src="assets/img/work-conference.webp" width="1100" height="825" loading="lazy" decoding="async" alt="โต๊ะลงทะเบียนงานประชุมและหน้าจอระบบงานอีเวนต์" data-i18n-attr="alt:work.2.alt">
+            </div>
+            <figcaption class="work-caption">
+              <span class="work-tag" data-i18n="work.2.tag">งานประชุมและเอ็กซ์โป</span>
+              <strong data-i18n="work.2.title">ระบบลงทะเบียนและระบบหน้างาน</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="work-card">
+            <div class="work-media">
+              <img src="assets/img/work-motorexpo-2019.webp" width="1100" height="825" loading="lazy" decoding="async" alt="เวทีและพื้นที่งานประชุม Motor Expo 2019" data-i18n-attr="alt:work.3.alt">
+            </div>
+            <figcaption class="work-caption">
+              <span class="work-tag">Motor Expo 2019</span>
+              <strong data-i18n="work.3.title">เวที พื้นที่งาน และการผลิต</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="work-card">
+            <div class="work-media">
+              <img src="assets/img/work-infrastructure.webp" width="1100" height="825" loading="lazy" decoding="async" alt="ตู้เซิร์ฟเวอร์ในห้องโครงสร้างระบบ" data-i18n-attr="alt:work.4.alt">
+            </div>
+            <figcaption class="work-caption">
+              <span class="work-tag" data-i18n="work.4.tag">โครงสร้างระบบ</span>
+              <strong data-i18n="work.4.title">เซิร์ฟเวอร์และระบบเบื้องหลัง</strong>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="events-note" data-reveal="">
+          <span aria-hidden="true" class="events-note-dot"></span>
+          <p data-i18n-html="events.note"><strong>MotorExpo</strong> คือจุดที่ทั้งสองอย่างบรรจบกัน — งานเอ็กซ์โปหน้างานและแพลตฟอร์มออนไลน์</p>
+          <a class="text-link" data-service="MotorExpo" href="#contact"><span data-i18n="events.noteLink">คุยเรื่อง MotorExpo</span><svg aria-hidden="true" class="icon"><use href="#i-arrow-up"></use></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Approach -->
+    <section aria-labelledby="approach-title" class="section approach" id="approach">
+      <div class="wrap">
+        <div class="section-head">
+          <div data-reveal="">
+            <p class="kicker"><span class="kicker-num">04</span><span data-i18n="approach.kicker">วิธีการทำงาน</span></p>
+            <h2 data-i18n="approach.title" id="approach-title">จากการคุยครั้งแรกถึงการใช้งานจริงทุกวัน</h2>
+          </div>
+          <p class="section-lede" data-i18n="approach.lede" data-reveal="">ทีมเล็ก รอบสั้น และซอฟต์แวร์ที่ได้เห็นผลเร็ว</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step" data-reveal="">
+            <span class="step-num">01</span>
+            <h3 data-i18n="step1Title">ทำความเข้าใจกระบวนการทำงาน</h3>
+            <p data-i18n="step1Desc">เราดูกระบวนการจริง — เคาน์เตอร์ พื้นที่ประมูล โชว์รูม — ก่อนเริ่มเขียนโค้ด</p>
+          </li>
+          <li class="step" data-reveal="">
+            <span class="step-num">02</span>
+            <h3 data-i18n="step2Title">ทำให้ชัดเจน</h3>
+            <p data-i18n="step2Desc">ดีไซน์ที่กดใช้งานได้และขอบเขตงานชัดเจน เพื่อให้รู้ว่าจะได้อะไรและราคาเท่าไร</p>
+          </li>
+          <li class="step" data-reveal="">
+            <span class="step-num">03</span>
+            <h3 data-i18n="step3Title">สร้างเป็นรอบ</h3>
+            <p data-i18n="step3Desc">ได้ซอฟต์แวร์ที่ใช้งานได้ทุกสองสัปดาห์ ฟีดแบ็กของคุณกำหนดรอบถัดไป ไม่ใช่การรื้อใหม่ตอนท้าย</p>
+          </li>
+          <li class="step" data-reveal="">
+            <span class="step-num">04</span>
+            <h3 data-i18n="step4Title">อยู่ต่อหลังเปิดใช้งาน</h3>
+            <p data-i18n="step4Desc">อบรม แก้ไข และเพิ่มฟีเจอร์เมื่อธุรกิจเปลี่ยน เราดูแลสิ่งที่เราส่งมอบ</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Values -->
+    <section aria-labelledby="values-title" class="section values-section">
+      <div class="wrap">
+        <h2 class="visually-hidden" data-i18n="values.title" id="values-title">ทำไมต้อง PowerPlayX</h2>
+        <div class="values-head" data-reveal="">
+          <p class="kicker" data-i18n="values.kicker">ทำไมต้อง PowerPlayX</p>
+        </div>
+        <div class="values" data-reveal="">
+          <div class="value">
+            <span class="value-icon"><svg aria-hidden="true" class="icon"><use href="#i-user"></use></svg></span>
+            <h3 data-i18n="value1Title">ทีมเดียว</h3>
+            <p data-i18n="value1Desc">ออกแบบ สร้าง และดูแลในที่เดียว — ไม่ต้องส่งต่อ</p>
+          </div>
+          <div class="value">
+            <span class="value-icon"><svg aria-hidden="true" class="icon"><use href="#i-shield"></use></svg></span>
+            <h3 data-i18n="value2Title">ข้อมูลของคุณ</h3>
+            <p data-i18n="value2Desc">PowerPOS รันบนเซิร์ฟเวอร์ของคุณ ข้อมูลยังเป็นของคุณ</p>
+          </div>
+          <div class="value">
+            <span class="value-icon"><svg aria-hidden="true" class="icon"><use href="#i-devices"></use></svg></span>
+            <h3 data-i18n="value3Title">ทุกหน้าจอ</h3>
+            <p data-i18n="value3Desc">Android Windows และ Android TV</p>
+          </div>
+          <div class="value">
+            <span class="value-icon"><svg aria-hidden="true" class="icon"><use href="#i-clock"></use></svg></span>
+            <h3 data-i18n="value4Title">ระยะยาว</h3>
+            <p data-i18n="value4Desc">เราอยู่ต่อเพื่ออัปเดตหลังเปิดใช้งาน</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section aria-labelledby="contact-title" class="section contact" id="contact">
+      <div class="wrap contact-grid">
+        <div class="contact-copy" data-reveal="">
+          <p class="kicker"><span class="kicker-num">05</span><span data-i18n="contact.kicker">ติดต่อ</span></p>
+          <h2 data-i18n="contact.title" id="contact-title">เล่าให้เราฟังว่าธุรกิจคุณทำอะไร แล้วเราจะบอกว่าสร้างอะไรให้ได้</h2>
+          <p class="contact-lede" data-i18n="contact.lede">คุยสั้น ๆ ก็พอรู้ว่าเราตรงกันไหม เอากระบวนการที่ยุ่งเหยิงมาได้เลย — นั่นคือส่วนที่เราชอบ</p>
+
+          <div class="contact-methods">
+            <div class="contact-method">
+              <span class="contact-ic"><svg aria-hidden="true" class="icon"><use href="#i-mail"></use></svg></span>
+              <span class="contact-method-copy">
+                <small data-i18n="contact.emailLabel">อีเมล</small>
+                <a href="mailto:powerplayx@gmail.com">powerplayx@gmail.com</a>
+              </span>
+              <button aria-label="คัดลอกอีเมล" class="copy-btn" data-copy="powerplayx@gmail.com" type="button">
+                <svg aria-hidden="true" class="icon"><use href="#i-copy"></use></svg><span data-i18n="contact.copy">คัดลอก</span>
+              </button>
+            </div>
+
+            <a class="contact-method" href="tel:+66851618676">
+              <span class="contact-ic"><svg aria-hidden="true" class="icon"><use href="#i-phone"></use></svg></span>
+              <span class="contact-method-copy">
+                <small data-i18n="contact.hotlineLabel">โทรศัพท์</small>
+                <strong>085-161-8676</strong>
+              </span>
+              <span class="contact-go"><svg aria-hidden="true" class="icon"><use href="#i-arrow-up"></use></svg></span>
+            </a>
+
+            <div class="contact-method contact-method--static">
+              <span class="contact-ic"><svg aria-hidden="true" class="icon"><use href="#i-user"></use></svg></span>
+              <span class="contact-method-copy">
+                <small data-i18n="contact.askLabel">ติดต่อ</small>
+                <strong>Mr.PowerPlayX</strong>
+              </span>
+            </div>
+          </div>
+
+          <p class="contact-person" data-i18n-html="contact.person">คุณจะได้คุยกับ <strong>Mr.PowerPlayX</strong> โดยตรง — ไม่ใช่คอลเซ็นเตอร์</p>
+        </div>
+
+        <div class="form-card" data-reveal="">
+          <h3 data-i18n="form.title">เริ่มโปรเจกต์</h3>
+          <p class="form-intro" data-i18n="form.intro">เล่าเรื่องธุรกิจและสิ่งที่คุณต้องการสั้น ๆ</p>
+
+          <form action="mailto:powerplayx@gmail.com" enctype="text/plain" id="contact-form" method="post">
+            <div class="form-row">
+              <div class="field">
+                <label for="name"><span data-i18n="form.nameLabel">ชื่อ</span> <span class="req">*</span></label>
+                <input autocomplete="name" data-i18n-attr="placeholder:form.namePh" id="name" name="name" placeholder="ชื่อของคุณ" required="" type="text"/>
+              </div>
+              <div class="field">
+                <label data-i18n="form.businessLabel" for="business">ธุรกิจ</label>
+                <input autocomplete="organization" data-i18n-attr="placeholder:form.businessPh" id="business" name="business" placeholder="ร้านค้า ตัวแทนจำหน่าย บ้านประมูล…" type="text"/>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="email"><span data-i18n="form.emailLabel">อีเมล</span> <span class="req">*</span></label>
+              <input autocomplete="email" id="email" name="email" placeholder="you@business.com" required="" type="email"/>
+            </div>
+
+            <div class="field">
+              <label data-i18n="form.interestLabel" for="interest">สนใจเรื่อง</label>
+              <div class="select-wrap">
+                <select id="interest" name="interest">
+                  <option data-i18n="form.optDefault" value="">ยังไม่แน่ใจ</option>
+                  <option value="PowerPOS">PowerPOS</option>
+                  <option value="PowerTV">PowerTV</option>
+                  <option value="PowerFTP">PowerFTP</option>
+                  <option data-i18n="form.optWebsite" value="Customer website">เว็บไซต์ลูกค้า</option>
+                  <option value="MotorExpo">MotorExpo</option>
+                  <option data-i18n="form.optAuction" value="Auction management">ระบบจัดการประมูล</option>
+                  <option data-i18n="form.optStore" value="Store management">ระบบจัดการร้านค้า</option>
+                  <option data-i18n="form.optPhoto" value="Event photography">ถ่ายภาพอีเวนต์</option>
+                  <option data-i18n="form.optExpo" value="Conference &amp; expo management">บริหารงานประชุมและเอ็กซ์โป</option>
+                  <option data-i18n="form.optTicket" value="Ticket system">ระบบตั๋ว</option>
+                  <option data-i18n="form.optOther" value="Something else">อื่น ๆ</option>
+                </select>
+                <svg aria-hidden="true" class="icon select-chevron"><use href="#i-arrow"></use></svg>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="message"><span data-i18n="form.messageLabel">ต้องการอะไร?</span> <span class="req">*</span></label>
+              <textarea data-i18n-attr="placeholder:form.messagePh" id="message" name="message" placeholder="ธุรกิจทำอะไร และส่วนไหนที่ทำให้ช้า?" required="" rows="4"></textarea>
+            </div>
+
+            <button class="btn btn-primary form-submit" type="submit"><span data-i18n="form.submit">ส่งข้อความ</span><svg aria-hidden="true" class="icon"><use href="#i-send"></use></svg></button>
+            <p class="form-note" data-i18n-html="form.note">ระบบจะเปิดแอปอีเมลพร้อมข้อความที่เตรียมไว้ หรือส่งตรงมาที่ <a href="mailto:powerplayx@gmail.com">powerplayx@gmail.com</a></p>
+            <p aria-live="polite" class="form-status" id="form-status" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a aria-label="PowerPlayX — กลับขึ้นด้านบน" class="brand" data-i18n-attr="aria-label:header.brandAria" href="#top">
+            <img alt="" class="brand-mark" height="40" src="assets/img/logo.svg" width="40"/>
+            <span class="brand-word">PowerPlay<span class="brand-x">X</span></span>
+          </a>
+          <p data-i18n="footer.tagline">ซอฟต์แวร์สำหรับเคาน์เตอร์ หน้าจอ และทุกอย่างที่อยู่ระหว่างนั้น</p>
+          <p class="footer-person" data-i18n-html="footer.builtBy">สร้างและดูแลโดย <strong>Mr.PowerPlayX</strong></p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.productsHead">สินค้า</h4>
+          <a href="releases.html#powerftp">PowerFTP</a>
+          <a href="releases.html#powerpos">PowerPOS</a>
+          <a href="releases.html#powertv">PowerTV</a>
+          <a href="releases.html#powereyes">PowerEyes</a>
+          <a href="releases.html#powerremote">PowerRemote</a>
+          <a href="releases.html#powerboot">PowerBoot</a>
+          <a data-i18n="footer.posSignin" href="/PowerPOS/login.php">เข้าสู่ระบบ PowerPOS</a>
+          <a data-i18n="footer.allReleases" href="releases.html">รีลีสทั้งหมด</a>
+          <a data-i18n="footer.downloads" href="download.html">ดาวน์โหลด Windows และ Android</a>
+          <a data-i18n="footer.support" href="donate.html">สนับสนุน PowerPlayX</a>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.doHead">สิ่งที่เราทำ</h4>
+          <a data-i18n="footer.web" href="#services">เว็บไซต์ลูกค้า</a>
+          <a href="#services">MotorExpo</a>
+          <a data-i18n="footer.auction" href="#services">ระบบจัดการประมูล</a>
+          <a data-i18n="footer.store" href="#services">ระบบจัดการร้านค้า</a>
+          <a data-i18n="footer.photo" href="#events">ถ่ายภาพอีเวนต์</a>
+          <a data-i18n="footer.expo" href="#events">บริหารงานประชุมและเอ็กซ์โป</a>
+          <a data-i18n="footer.ticket" href="#ticketing">ระบบตั๋ว</a>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.contactHead">ติดต่อ</h4>
+          <a href="mailto:powerplayx@gmail.com">powerplayx@gmail.com</a>
+          <a href="tel:+66851618676">085-161-8676</a>
+          <span data-i18n="footer.ask">ติดต่อ Mr.PowerPlayX</span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footer.copyright">© 2026 PowerPlayX สงวนลิขสิทธิ์</span>
+        <span class="footer-bottom-links"><a href="#products">PowerPOS</a><a href="#products">PowerTV</a><a data-i18n="footer.custom" href="#contact">ซอฟต์แวร์สั่งทำ</a><a data-i18n="footer.events" href="#events">อีเวนต์</a></span>
+        <a class="back-top" href="#top"><span data-i18n="footer.backTop">กลับขึ้นด้านบน</span><svg aria-hidden="true" class="icon"><use href="#i-arrow-up"></use></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/i18n-en.js"></script>
+  <script src="assets/js/site.js"></script>
+
+
+</body></html>

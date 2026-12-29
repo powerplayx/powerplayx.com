@@ -1,0 +1,6 @@
+# Local export, not part of the public website source.
+PowerRemote-IR-*.json
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
