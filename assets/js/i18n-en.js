@@ -333,5 +333,5 @@ window.PPX_EN = {
   "releases.shotFtpWinAlt": "PowerFTP on Windows with dual file panes",
   "releases.shotPosWinAlt": "PowerPOS on Windows showing the register and order cart",
   "releases.shotTvAndroidTvAlt": "PowerTV on Android TV showing the channel guide",
-  "downloads.checked": "Checked 29 Dec 2026"
+  "downloads.checked": "Checked 30 Dec 2026"
 };

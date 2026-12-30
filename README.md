@@ -110,11 +110,11 @@ The site still uses root-relative links (`/PowerPOS/...`) for the PowerPOS web s
 
 ## Releases page
 
-`releases.html` is the public downloads hub. It was refreshed from the public GitHub API on **2026-12-29** and groups the current Android and Windows builds:
+`releases.html` is the public downloads hub. It was refreshed from the public GitHub API on **2026-12-30** and groups the current Android and Windows builds:
 
 - **PowerFTP** — Android (`PowerFTP-kotlin`, v1.30), Windows · Lazarus (`PowerFTP-lazarus`, v1.31)
 - **PowerPOS** — Android (`PowerPOS-mobile`, v1.0.42), Windows (`PowerPOS-win`, v1.0.35), Windows · Lazarus (`PowerPOS-lazarus`, v1.10)
-- **PowerTV** — Android TV (`PowerTV-kotlin`, v2.90; native Kotlin APK for Android TV, tablets and phones) with a **Live Web version** button to `/play/`
+- **PowerTV** — Android TV (`PowerTV-kotlin`, v2.91; native Kotlin APK for Android TV, tablets and phones) with a **Live Web version** button to `/play/`
 - **PowerEyes** — Android (`PowerEyes-mobile`, v1.1)
 - **PowerRemote** — Android (`PowerRemote`, v0.82)
 - **PowerBoot** — Android (`PowerBoot`, v1.3.0; release APK)
@@ -130,7 +130,7 @@ Each platform card has:
 - **Windows / Android / Android TV**: **Download latest** → `download.html?app=...&platform=...` (the newest installer/APK) and **Release page** → GitHub's latest release. Direct source-code links are intentionally not shown on the public product cards; only release binaries are listed. PowerTV's card also has **Live Web version** → `https://powerplayx.com/play/`.
 - direct file links for the snapshot assets (sizes; SHA-256 where published)
 
-The page itself is static; the **Download latest** buttons call `download.html`, which finds the latest release through the GitHub API. The displayed version labels and direct-file links are the **2026-12-29 snapshot**; on that date the resolver returned the same versions for the listed builds. Regenerate the snapshot after future releases if you want the labels/file lists to follow.
+The page itself is static; the **Download latest** buttons call `download.html`, which finds the latest release through the GitHub API. The displayed version labels and direct-file links are the **2026-12-30 snapshot**; on that date the resolver returned the same versions for the listed builds. Regenerate the snapshot after future releases if you want the labels/file lists to follow.
 
 The homepage points to this hub:
 
@@ -144,7 +144,7 @@ The homepage points to this hub:
 
 ## Dynamic downloads (`download.html`)
 
-`download.html` is the **Windows/Android downloads page**. With no query parameters it shows six product cards — PowerFTP, PowerPOS, PowerTV, PowerEyes, PowerRemote and PowerBoot — covering Windows, Android and Android TV builds. Each card also has a screenshot example at the top and visible latest-version badges (checked 29 Dec 2026); each button links back to `download.html?app=...&platform=...`; the inline JavaScript resolver then finds the current GitHub release asset and redirects to it. It also powers the **Download latest** buttons on the matching cards in `releases.html`. No PHP or server-side process is involved.
+`download.html` is the **Windows/Android downloads page**. With no query parameters it shows six product cards — PowerFTP, PowerPOS, PowerTV, PowerEyes, PowerRemote and PowerBoot — covering Windows, Android and Android TV builds. Each card also has a screenshot example at the top and visible latest-version badges (checked 30 Dec 2026); each button links back to `download.html?app=...&platform=...`; the inline JavaScript resolver then finds the current GitHub release asset and redirects to it. It also powers the **Download latest** buttons on the matching cards in `releases.html`. No PHP or server-side process is involved.
 
 | App | Platform | Endpoint | Asset |
 | --- | --- | --- | --- |
@@ -173,7 +173,7 @@ How it works:
 
 **Scope:** Android, Android TV and Windows are supported for PowerFTP, PowerPOS, PowerTV and PowerRemote; PowerEyes is currently Android-only because its Windows repos are gone; PowerBoot is Android-only. PowerFTP Windows is the Windows · Lazarus build, and PowerPOS lists both PowerPOS-win and PowerPOS-lazarus. Linux builds, `PowerEyes-pc`, `PowerGarage` and a separate PowerTV web card are not listed; PowerTV's live web player is available as the **Live Web version** button on its Android TV card. PowerPOS web sign-in is retained as a management service. PowerBoot's USB-drive modes need a supported OTG drive; its experimental Phone USB mode requires root and a compatible USB gadget, and Network boot needs a UEFI HTTP Boot-capable PC.
 
-As of **29 Dec 2026**, the resolver returned: PowerFTP Android Kotlin v1.30 / Windows · Lazarus v1.31; PowerPOS Android v1.0.42 / Windows v1.0.35 / Windows Lazarus v1.10; PowerTV Android TV v2.90 (from `PowerTV-kotlin`); PowerEyes Android v1.1; PowerRemote Android v0.82; PowerBoot Android v1.3.0.
+As of **30 Dec 2026**, the resolver returned: PowerFTP Android Kotlin v1.30 / Windows · Lazarus v1.31; PowerPOS Android v1.0.42 / Windows v1.0.35 / Windows Lazarus v1.10; PowerTV Android TV v2.91 (from `PowerTV-kotlin`); PowerEyes Android v1.1; PowerRemote Android v0.82; PowerBoot Android v1.3.0.
 
 If you would rather keep resolution server-side, the previous PHP resolver can be restored and exposed at `/download.html` with an Apache `.htaccess` rewrite; the current implementation deliberately uses only a static HTML file.
 
@@ -294,7 +294,7 @@ The native form fallback is already a `mailto:` action.
 
 **Note on service descriptions:** MotorExpo, auction management, store management, event photography, conference/expo management and the ticket system are described from the brief. The ticketing features are a standard set (online sales, QR tickets, check-in, reporting) — tell me if your system has seat selection, multiple ticket types, agent sales or other features and I will adjust the copy.
 
-**Note on product claims:** The public GitHub releases and `download.html` are the primary downloads. The release page's static list is the **29 Dec 2026** snapshot: PowerFTP Android Kotlin v1.30 / Windows · Lazarus v1.31; PowerPOS Android v1.0.42 / Windows v1.0.35 / Windows Lazarus v1.10; PowerTV Android TV v2.90 (native `PowerTV-kotlin`); PowerEyes Android v1.1; PowerRemote v0.82; PowerBoot v1.3.0 (release APK). PowerASM, PowerEyes-pc (Linux), PowerGarage and other Linux builds are not listed. The `/PowerTV/` web player remains live and is linked as the **Live Web version** button to `/play/`; `/PowerTV/download.html` and `/PowerPOS/download.html` remain unlinked. PowerPOS web sign-in stays linked.
+**Note on product claims:** The public GitHub releases and `download.html` are the primary downloads. The release page's static list is the **30 Dec 2026** snapshot: PowerFTP Android Kotlin v1.30 / Windows · Lazarus v1.31; PowerPOS Android v1.0.42 / Windows v1.0.35 / Windows Lazarus v1.10; PowerTV Android TV v2.91 (native `PowerTV-kotlin`); PowerEyes Android v1.1; PowerRemote v0.82; PowerBoot v1.3.0 (release APK). PowerASM, PowerEyes-pc (Linux), PowerGarage and other Linux builds are not listed. The `/PowerTV/` web player remains live and is linked as the **Live Web version** button to `/play/`; `/PowerTV/download.html` and `/PowerPOS/download.html` remain unlinked. PowerPOS web sign-in stays linked.
 
 ---
 
@@ -327,7 +327,7 @@ Open `http://127.0.0.1:8765/` for Thai or `http://127.0.0.1:8765/?lang=en` for E
 - `download.html` resolver verified against live GitHub latest-release responses for every current variant: PowerFTP Kotlin Android, PowerFTP Windows · Lazarus, PowerPOS Win/Lazarus/Android, PowerTV Android TV, PowerEyes Android, PowerRemote and PowerBoot
 - `download.html` verified on 2026-12-29: PowerFTP Android Kotlin v1.30 (debug skipped) / Windows · Lazarus v1.31; PowerPOS Android v1.0.42 / Windows v1.0.35 / Windows Lazarus v1.10; PowerTV Android TV v2.90 from `PowerTV-kotlin`; PowerEyes Android v1.1; PowerRemote v0.82 release APK (debug skipped); PowerBoot Android v1.3.0 release APK (debug skipped)
 - `download.html`: 29 live resolver cases pass, covering `format=zip` / `format=exe`, Lazarus endpoints, aliases (`app=PowerPOS&os=win`, `android-tv`, `eyes`, `remote`, `boot`), release-APK selection and error states; page mode (no fetch/no redirect), fresh-fetch preference and offline `localStorage` fallback pass from the prior test suite
-- Download page: PowerTV and PowerBoot cards rendered in EN desktop at 1440 and TH/EN mobile at 390 with no horizontal overflow; PowerTV shows v2.90, Android TV download plus **Live Web version** to `https://powerplayx.com/play/`; PowerFTP has two rows (Windows · Lazarus, Android), PowerPOS three (Windows, Windows · Lazarus, Android), PowerEyes, PowerRemote and PowerBoot Android only; 12 download links map to the resolver
+- Download page: PowerTV and PowerBoot cards rendered in EN desktop at 1440 and TH/EN mobile at 390 with no horizontal overflow; PowerTV shows v2.91, Android TV download plus **Live Web version** to `https://powerplayx.com/play/`; PowerFTP has two rows (Windows · Lazarus, Android), PowerPOS three (Windows, Windows · Lazarus, Android), PowerEyes, PowerRemote and PowerBoot Android only; 12 download links map to the resolver
 - Homepage PowerTV card links to `releases.html#powertv` and has a **Live Web version** button to `https://powerplayx.com/play/`; PowerPOS sign-in remains
 - PowerTV **Live Web version** buttons verified on homepage, download page and releases page; PowerPOS sign-in stays in all four page footers
 - PowerFTP benchmark section still renders; 5/6 badge, six comparison rows and multipliers match `ftp-compare.pdf`; PDF link and releases callout verified
